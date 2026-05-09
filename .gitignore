@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# local env
+.env
+.env.*
+
+# dependencies / build artifacts
+node_modules/
+dist/
+build/
+.cache/
